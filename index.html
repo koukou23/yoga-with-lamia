@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yoga with Lamia</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🧘</span>
+        <span class="logo-text">Yoga <span class="logo-highlight">with Lamia</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+        <li><a href="#debutant" class="nav-link">Débutant</a></li>
+        <li><a href="#intermediaire" class="nav-link">Intermédiaire</a></li>
+        <li><a href="#avance" class="nav-link">Avancé</a></li>
+        <li><a href="#planning" class="nav-link">Planning</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Bienvenue</span>
+      <h1 class="hero-title">Trouve ton équilibre</h1>
+      <p class="hero-subtitle">Des cours de yoga pour tous les niveaux, guidés avec douceur et bienveillance. <br>Lamia t'accompagne dans ta pratique, pas à pas.</p>
+      <div class="hero-actions">
+        <a href="#debutant" class="btn btn-primary">Commencer l'aventure</a>
+        <a href="#planning" class="btn btn-outline">Voir le planning</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-label">Cours vidéo</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Niveaux</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="420">0</span>
+          <span class="stat-label">Minutes de pratique</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="levels-overview">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Parcours</span>
+        <h2>Choisis ton niveau</h2>
+        <p>Que tu découvres le yoga ou que tu sois une pratiquante confirmée, il y a un cours pour toi.</p>
+      </div>
+      <div class="levels-cards">
+        <a href="#debutant" class="level-card level-beginner">
+          <div class="level-card-icon">🌱</div>
+          <h3>Débutant</h3>
+          <p>Les bases du yoga en douceur. Postures simples, respiration, relaxation.</p>
+          <span class="level-card-link">Découvrir →</span>
+        </a>
+        <a href="#intermediaire" class="level-card level-intermediate">
+          <div class="level-card-icon">🌸</div>
+          <h3>Intermédiaire</h3>
+          <p>Enchaînements plus fluides, postures tenues plus longtemps, équilibre.</p>
+          <span class="level-card-link">Découvrir →</span>
+        </a>
+        <a href="#avance" class="level-card level-advanced">
+          <div class="level-card-icon">🔥</div>
+          <h3>Avancé</h3>
+          <p>Postures complexes, inversions, souplesse profonde et maîtrise du souffle.</p>
+          <span class="level-card-link">Découvrir →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cours-section" id="debutant">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Niveau 1</span>
+        <h2>🌱 Débutant</h2>
+        <p>Parfait pour commencer. Des cours doux pour apprendre les postures fondamentales.</p>
+      </div>
+      <div class="cours-grid">
+        <div class="cours-card" data-video="yxnUdBCBALk">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80" alt="Yoga doux" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">15 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-debutant">Débutant</span>
+            <h3>Réveil en douceur</h3>
+            <p>Une séance matinale pour réveiller le corps en douceur. Étirements et respiration.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🧘 Souplesse</span>
+              <span class="cours-focus">🌬 Respiration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="G3Mb6N02Zkk">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80" alt="Yoga posture" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">30 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-debutant">Débutant</span>
+            <h3>Les 5 postures essentielles</h3>
+            <p>Apprends les postures de base : chien tête en bas, guerrier, arbre, triangle, montagne.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🧘 Postures</span>
+              <span class="cours-focus">📐 Alignement</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="8bfMg7_5rvk">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?w=600&q=80" alt="Yoga relaxation" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">12 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-debutant">Débutant</span>
+            <h3>Relaxation & Méditation</h3>
+            <p>Une séance calme pour se détendre, relâcher les tensions et méditer en douceur.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🧘 Relaxation</span>
+              <span class="cours-focus">🌬 Méditation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="_OQLbx_NbFE">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?w=600&q=80" alt="Yoga respiration" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">8 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-debutant">Débutant</span>
+            <h3>Respiration consciente</h3>
+            <p>Maîtrise les techniques de respiration (Pranayama) pour calmer l'esprit.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🌬 Pranayama</span>
+              <span class="cours-focus">🧘 Calme</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cours-section" id="intermediaire">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Niveau 2</span>
+        <h2>🌸 Intermédiaire</h2>
+        <p>Tu connais les bases ? Approfondis ta pratique avec des enchaînements plus dynamiques.</p>
+      </div>
+      <div class="cours-grid">
+        <div class="cours-card" data-video="TQOX_xnPtjA">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?w=600&q=80" alt="Vinyasa flow" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">30 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-intermediaire">Intermédiaire</span>
+            <h3>Vinyasa Flow</h3>
+            <p>Un enchaînement fluide et dynamique qui synchronise le mouvement et le souffle.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🔥 Flow</span>
+              <span class="cours-focus">🌬 Souffle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="rzx5b7MAzmM">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?w=600&q=80" alt="Equilibre" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">40 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-intermediaire">Intermédiaire</span>
+            <h3>Équilibre & Force</h3>
+            <p>Postures sur une jambe, guerriers avancés, et travail de la sangle abdominale.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">⚖️ Équilibre</span>
+              <span class="cours-focus">💪 Force</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="kdA_fg2RRn4">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600&q=80" alt="Yoga flexibilité" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">45 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-intermediaire">Intermédiaire</span>
+            <h3>Ouverture du corps</h3>
+            <p>Postures ciblées pour ouvrir les hanches, les épaules et gagner en souplesse.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🧘 Souplesse</span>
+              <span class="cours-focus">🦋 Hanches</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="XVNHKDGZ7-M">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1593810450967-f9c42742e326?w=600&q=80" alt="Yoga dos" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">45 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-intermediaire">Intermédiaire</span>
+            <h3>Dos & Posture</h3>
+            <p>Renforce le dos, ouvre la poitrine et améliore ta posture au quotidien.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🔙 Dos</span>
+              <span class="cours-focus">📐 Posture</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cours-section" id="avance">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Niveau 3</span>
+        <h2>🔥 Avancé</h2>
+        <p>Pour les yoginis expérimentées qui veulent repousser leurs limites.</p>
+      </div>
+      <div class="cours-grid">
+        <div class="cours-card" data-video="9kOCY0KNByw">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=600&q=80" alt="Yoga avancé" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">40 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-avance">Avancé</span>
+            <h3>Power Yoga</h3>
+            <p>Une séance intense qui combine force, endurance et souplesse. Prépare-toi à transpirer !</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">💪 Power</span>
+              <span class="cours-focus">🔥 Intense</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="TChLcnzgC5M">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="Inversions" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">45 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-avance">Avancé</span>
+            <h3>Inversions & Équilibre</h3>
+            <p>Posture sur la tête, avant-bras, équilibre sur les mains. Progressions sécurisées.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🔄 Inversions</span>
+              <span class="cours-focus">⚖️ Équilibre</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="u7Z2saDveuE">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?w=600&q=80" alt="Yoga profond" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">60 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-avance">Avancé</span>
+            <h3>Flexibilité Profonde</h3>
+            <p>Grand écart, pont, pince avancée. Étirements profonds pour gagner en amplitude.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🧘 Flexibilité</span>
+              <span class="cours-focus">📐 Amplitude</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cours-card" data-video="ZbtVVYBLCug">
+          <div class="cours-card-image">
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80" alt="Arm balance" loading="lazy">
+            <div class="cours-card-overlay">
+              <span class="play-btn">▶ Regarder</span>
+            </div>
+            <span class="cours-duration">20 min</span>
+          </div>
+          <div class="cours-card-body">
+            <span class="cours-level level-avance">Avancé</span>
+            <h3>Équilibre sur les mains</h3>
+            <p>Techniques progressives pour maîtriser le poirier et les équilibres sur les mains.</p>
+            <div class="cours-card-footer">
+              <span class="cours-focus">🤸‍♀️ Poirier</span>
+              <span class="cours-focus">💪 Force</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-player-section" id="videoPlayer">
+    <div class="video-player-overlay" id="videoOverlay"></div>
+    <div class="video-player-container" id="videoContainer">
+      <button class="video-close-btn" id="videoClose">✕</button>
+      <div class="video-wrapper">
+        <iframe id="videoIframe" src="" frameborder="0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="planning-section" id="planning">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Planning</span>
+        <h2>📅 Ton programme hebdomadaire</h2>
+        <p>Un planning suggéré pour t'organiser. Adapte-le à ton rythme !</p>
+      </div>
+      <div class="planning-grid">
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Lundi</h3>
+            <span class="day-level">Débutant</span>
+          </div>
+          <p>Réveil en douceur</p>
+          <span class="day-duration">15 min</span>
+        </div>
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Mardi</h3>
+            <span class="day-level">Intermédiaire</span>
+          </div>
+          <p>Vinyasa Flow</p>
+          <span class="day-duration">30 min</span>
+        </div>
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Mercredi</h3>
+            <span class="day-level">Repos</span>
+          </div>
+          <p>Respiration consciente</p>
+          <span class="day-duration">15 min</span>
+        </div>
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Jeudi</h3>
+            <span class="day-level">Intermédiaire</span>
+          </div>
+          <p>Équilibre & Force</p>
+          <span class="day-duration">25 min</span>
+        </div>
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Vendredi</h3>
+            <span class="day-level">Débutant</span>
+          </div>
+          <p>Les 5 postures essentielles</p>
+          <span class="day-duration">20 min</span>
+        </div>
+        <div class="planning-day highlight">
+          <div class="day-header">
+            <h3>Samedi</h3>
+            <span class="day-level">Avancé</span>
+          </div>
+          <p>Power Yoga</p>
+          <span class="day-duration">40 min</span>
+        </div>
+        <div class="planning-day">
+          <div class="day-header">
+            <h3>Dimanche</h3>
+            <span class="day-level">Repos</span>
+          </div>
+          <p>Relaxation & Méditation</p>
+          <span class="day-duration">25 min</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="propos-section" id="propos">
+    <div class="container">
+      <div class="propos-content">
+        <div class="propos-text">
+          <span class="section-tag">Qui je suis</span>
+          <h2>✨ Lamia</h2>
+          <p>Je suis passionnée de yoga depuis plus de 5 ans. J'ai créé ce site pour partager ma pratique et t'accompagner dans ton cheminement, quel que soit ton niveau.</p>
+          <p>Le yoga m'a appris la patience, la bienveillance envers moi-même, et la force intérieure. Je crois que chaque femme mérite de découvrir cette magie.</p>
+          <p class="propos-signature">Avec tout mon amour, <br><strong>Lamia</strong> 🧘</p>
+        </div>
+        <div class="propos-image">
+          <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=600&q=80" alt="Lamia yoga" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2>💬 Une question ?</h2>
+        <p>Tu veux un conseil personnalisé ou une séance adaptée à tes besoins ? Écris-moi !</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Ton prénom</label>
+            <input type="text" id="name" placeholder="Marie" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Ton email</label>
+            <input type="email" id="email" placeholder="marie@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="level-select">Ton niveau</label>
+          <select id="level-select">
+            <option value="">Choisis ton niveau</option>
+            <option>Débutant</option>
+            <option>Intermédiaire</option>
+            <option>Avancé</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Ton message</label>
+          <textarea id="message" rows="4" placeholder="Dis-moi tout..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Envoyer →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">🧘</span>
+          <span class="logo-text">Yoga <span class="logo-highlight">with Lamia</span></span>
+        </div>
+        <p class="footer-text">Fait avec ❤️ pour toutes les femmes qui veulent trouver leur équilibre.</p>
+        <div class="footer-links">
+          <a href="#accueil">Accueil</a>
+          <a href="#debutant">Cours</a>
+          <a href="#planning">Planning</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Yoga with Lamia. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
